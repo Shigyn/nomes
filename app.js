@@ -2,9 +2,11 @@
   const P = window.PIECES, $ = (id) => document.getElementById(id);
   const fiche = $('fiche'), panier = $('panier');
   let courant = null, lignes = [];
+  try { lignes = (JSON.parse(localStorage.getItem('nomes-panier')) || []).filter((l) => P[l.id]); } catch { lignes = []; }
   const euros = (n) => n.toLocaleString('fr-FR') + ' €';
 
   const dessiner = () => {
+    try { localStorage.setItem('nomes-panier', JSON.stringify(lignes)); } catch { /* navigation privée */ }
     $('nb').textContent = lignes.reduce((s, l) => s + l.q, 0);
     $('lignes').replaceChildren(...lignes.map((l, i) => {
       const li = document.createElement('li'), img = new Image(), nom = document.createElement('strong'), prix = document.createElement('span'), retirer = document.createElement('button');
@@ -40,5 +42,9 @@
     d.querySelector('[data-fermer]').addEventListener('click', () => d.close());
     d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
   });
+  document.querySelectorAll('.alerte').forEach((f) => f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    f.querySelector('.retour').textContent = /.+@.+\..+/.test(f.mel.value) ? 'C’est noté. Sur le vrai site, l’adresse arrive dans votre liste.' : 'Il manque une adresse e-mail valide.';
+  }));
   dessiner();
 })();

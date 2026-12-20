@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Livraison, retours et tailles, Nomes</title>
+<meta name="description" content="Livraison, retours et guide des tailles de la boutique Nomes.">
+<meta property="og:title" content="Livraison, retours et tailles, Nomes"><meta property="og:description" content="Livraison, retours et guide des tailles de la boutique Nomes."><meta property="og:image" content="https://shigyn.github.io/nomes/photos/partage.jpg">
+<meta name="theme-color" content="#0c0c0b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header class="tete"><nav aria-label="Menu"><a href="homme.html">Homme</a><a href="femme.html">Femme</a><a href="enfant.html">Enfant</a><a href="marque.html">La marque</a></nav><details class="menu"><summary>Menu</summary><div><a href="homme.html">Homme</a><a href="femme.html">Femme</a><a href="enfant.html">Enfant</a><a href="marque.html">La marque</a><a href="livraison.html">Livraison et tailles</a></div></details><a class="marque" href="index.html">Nomes</a><button type="button" class="sac" id="ouvrir-panier">Panier (<span id="nb">0</span>)</button></header>
+<main id="haut">
+<section class="infos tete-page"><div class="env"><h1>Livraison et tailles</h1><p class="note">Délais, tarifs et mesures d’exemple, à ajuster avec vous.</p>
+<div class="infos-grille"><div><h2>Livraison</h2><p>À domicile ou en point relais, sous 2 à 4 jours ouvrés. Offerte à partir de 150 €.</p></div><div><h2>Retours</h2><p>14 jours pour changer d’avis. La pièce revient non portée, avec son étiquette, et vous êtes remboursé.</p></div></div>
+<h2 id="tailles">Guide des tailles homme</h2><div class="table"><table><thead><tr><th scope="col">Taille</th><th scope="col">Poitrine</th><th scope="col">Taille (tour)</th><th scope="col">Manches</th></tr></thead><tbody><tr><th scope="row">S</th><td>90 à 94 cm</td><td>76 à 80 cm</td><td>62 cm</td></tr><tr><th scope="row">M</th><td>96 à 100 cm</td><td>82 à 86 cm</td><td>64 cm</td></tr><tr><th scope="row">L</th><td>102 à 106 cm</td><td>88 à 92 cm</td><td>66 cm</td></tr><tr><th scope="row">XL</th><td>108 à 112 cm</td><td>94 à 98 cm</td><td>67 cm</td></tr></tbody></table></div>
+<figure><img src="photos/trame.webp" width="1600" height="1000" loading="lazy" alt="La trame serrée d’une maille grise"><span class="exemple">Photo d’exemple</span></figure></div></section>
+</main>
+<footer class="pied"><div class="env"><p class="marque">Nomes</p><a href="livraison.html">Livraison et retours</a><a href="livraison.html#tailles">Guide des tailles</a><a href="marque.html">La marque</a><p>Aperçu du site</p></div></footer>
+<dialog id="fiche" aria-labelledby="f-nom"><button type="button" class="fermer" data-fermer>Fermer</button><div class="fiche-grille"><img id="f-img" src="photos/polo.webp" alt="" width="900" height="1200"><div class="fiche-texte"><h2 id="f-nom"></h2><p id="f-desc"></p><p class="prix" id="f-prix"></p><fieldset><legend>Taille</legend><div class="tailles"><label><input type="radio" name="taille" value="S"><span>S</span></label><label><input type="radio" name="taille" value="M" checked><span>M</span></label><label><input type="radio" name="taille" value="L"><span>L</span></label><label><input type="radio" name="taille" value="XL"><span>XL</span></label></div></fieldset><button type="button" class="btn" id="ajouter">Ajouter au panier</button><p><a href="livraison.html#tailles">Guide des tailles</a></p></div></div></dialog>
+<dialog id="panier" aria-labelledby="p-titre"><button type="button" class="fermer" data-fermer>Fermer</button><h2 id="p-titre">Votre panier</h2><ul id="lignes"></ul><p class="total" id="total"></p><button type="button" class="btn" id="payer">Passer au paiement</button><p class="retour" id="retour" role="status" aria-live="polite"></p></dialog>
+<script src="pieces.js?v=1" defer></script><script src="app.js?v=2" defer></script>
+</body></html>
